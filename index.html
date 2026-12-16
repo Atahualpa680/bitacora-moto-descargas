@@ -141,7 +141,7 @@
         El cuaderno digital 100% sin internet diseñado para mototaxistas y repartidores en Venezuela. Controla tus ganancias reales, mantenimiento preventivo y documentos en un solo lugar.
       </p>
       <div class="cta-box">
-        <a class="btn-download" href="https://github.com/Atahualpa680/bitacora-moto-descargas/releases/latest/download/Bitacora_Moto_VE_v1.apk">
+       <a id="btn-descarga-apk" class="btn-download" href="https://github.com/Atahualpa680/bitacora-moto-app/releases/latest/download/app-arm64-v8a-release.apk">
           ⬇ DESCARGAR APP ANDROID (APK)
         </a>
         <span class="meta-info">Versión 1.0.0 • Android 7.0+ • 47.7 MB • Sin Google Play</span>
@@ -189,5 +189,25 @@
       <p>© 2026 Bitácora Moto VE • Todos los derechos reservados.</p>
     </footer>
   </div>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const esIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+                  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+    if (esIOS) {
+      const btnApk = document.getElementById("btn-descarga-apk");
+      if (btnApk) {
+        btnApk.removeAttribute("href");
+        btnApk.style.opacity = "0.45";
+        btnApk.style.cursor = "not-allowed";
+        btnApk.innerText = "APK no disponible en iPhone (Usa la Versión Web)";
+        btnApk.addEventListener("click", function (e) {
+          e.preventDefault();
+          alert("Los archivos APK solo funcionan en Android. En iPhone usa la Versión Web.");
+        });
+      }
+    }
+  });
+</script>
 </body>
 </html>
