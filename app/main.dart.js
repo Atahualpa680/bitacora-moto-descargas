@@ -9004,7 +9004,7 @@ return A.F($async$a9s,r)},
 v4(){var s=0,r=A.G(t.xt),q,p=2,o=[],n,m,l,k,j,i,h,g
 var $async$v4=A.H(function(a,b){if(a===1){o.push(b)
 s=p}for(;;)switch(s){case 0:p=4
-n=A.fG("https://raw.githubusercontent.com/Atahualpa680/bitacora_moto/main/tarifa_mensual.json?t="+Date.now(),0,null)
+n=A.fG("https://raw.githubusercontent.com/Atahualpa680/bitacora-moto-descargas/main/tarifa_mensual.json?t="+Date.now(),0,null)
 s=7
 return A.t(A.b45(n).NK(B.Iy),$async$v4)
 case 7:m=b
